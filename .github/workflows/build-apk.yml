@@ -27,7 +27,7 @@ jobs:
 
       - name: Décompresser le projet
         run: |
-          unzip mot-sur-le-front-projet-Android.zip -d source
+          unzip Mot-sur-le-front-projet-Android.zip -d source
 
       - name: Construire l'APK
         run: gradle -p source assembleDebug
